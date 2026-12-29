@@ -50,6 +50,7 @@ export default async (interaction) => {
     }
 
     const userData = data[guildId].users[userId];
+    userData.materials ??= {};
 
     if (Array.isArray(userData.inventory)) {
         userData.inventory = {
