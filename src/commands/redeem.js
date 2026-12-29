@@ -119,8 +119,8 @@ export default async (interaction) => {
     if (fentanyl > 0) rewards.push(`+${fentanyl.toLocaleString()} fentanyl`);
 
     const balance = [];
-    if (userData.crack > 0) balance.push(`${userData.crack.toLocaleString()} Crack`);
-    if (userData.fentanyl > 0) balance.push(`${userData.fentanyl.toLocaleString()} Fentanyl`);
+    if (userData.crack > 0) balance.push(`${userData.crack.toLocaleString()} crack`);
+    if (userData.fentanyl > 0) balance.push(`${userData.fentanyl.toLocaleString()} fentanyl`);
 
     const embed = new EmbedBuilder()
         .setTitle('🎁 Code Redeemed')
