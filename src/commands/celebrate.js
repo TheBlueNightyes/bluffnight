@@ -53,7 +53,7 @@ export default (interaction) => {
     }
 
     const rewards = [
-        50_000, 75_000, 100_000, 250_000, 500_000, 1_000_000,
+        50_000, 75_000, 100_000, 250_000, 500_000, 1_000_000, 5_000_000, 10_000_000, 25_000_000, 100_000_000
     ];
     const reward = rewards[Math.floor(Math.random() * rewards.length)];
 
