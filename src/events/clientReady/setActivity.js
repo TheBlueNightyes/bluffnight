@@ -4,7 +4,7 @@ import { startStockUpdater } from '../../systems/stockUpdater.js'
 export default async function(client) {
     if (client.user) {
         await client.user.setActivity({
-            name: 'ME BIRTHDAYY!!!',
+            name: 'you...',
             type: ActivityType.Watching
         })
     }
